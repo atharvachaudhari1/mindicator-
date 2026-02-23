@@ -1,0 +1,16 @@
+fastapi>=0.115.4
+uvicorn[standard]>=0.32.0
+SQLAlchemy>=2.0.36
+pydantic>=2.12.0
+qrcode>=7.4.2
+Pillow>=10.4.0
+# web3, py-solc-x: optional for blockchain; excluded for easier local install
+python-dotenv
+jinja2
+moviepy
+google-cloud-texttospeech
+pillow
+edge-tts
+elevenlabs
+passlib[bcrypt]
+python-multipart
